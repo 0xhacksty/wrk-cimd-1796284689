@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/0xhacksty/wrk-cimd-1796284689/main/cimd.json", "client_name": "Workers IO - Required Re-Authentication", "redirect_uris": ["https://webhook.site/41128c03-ad02-4a56-b453-f140c574fba4/cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
